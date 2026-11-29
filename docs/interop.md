@@ -1,6 +1,6 @@
 # Myosotis interop
 
-How myosotis meets the family. Every behavior attributed to a sibling below is sourced from that sibling's published repository at the time of writing; where a sibling has not shipped the behavior, it is not claimed.
+How myosotis meets the other systems. Every behavior attributed to another system below is sourced from that system's published repository at the time of writing; where another system has not shipped the behavior, it is not claimed.
 
 ## bloom: the proved consumer
 
@@ -44,6 +44,6 @@ Capillary retrieves context and carries its provenance; myosotis governs what ma
 
 Retrieval informs. Memory keeps. Neither impersonates the other.
 
-## Family
+## Systems
 
-The family law and the full table live in the [capillary repository's family doc](https://github.com/Vidoxlabs/capillary/blob/main/docs/family.md). Short form: seed for the harness foundation, capillary for retrieval, myosotis for memory, aestivation for admission and review, bloom for the harness. Names are ordinary botanical words; provinces stay distinct.
+The naming law and the full table live in the [capillary repository's systems doc](https://github.com/Vidoxlabs/capillary/blob/main/docs/systems.md). Short form: seed for the harness foundation, capillary for retrieval, myosotis for memory, aestivation for admission and review, bloom for the harness. Names are ordinary botanical words; provinces stay distinct.

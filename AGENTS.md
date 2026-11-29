@@ -2,7 +2,7 @@
 
 ## What this is
 
-Myosotis is the governed memory fabric in the public bloom agent family. It holds the contracts and modules for a memory system with two promises on its face:
+Myosotis is the governed memory fabric across the public agent systems. It holds the contracts and modules for a memory system with two promises on its face:
 
 1. It only keeps memory it was permitted to keep.
 2. When asked to forget, the forgetting is structural, not cosmetic.
@@ -62,7 +62,7 @@ Forget removes the record and bumps the epoch. A projection stamped earlier fail
 | Tool faces, skills, hooks, cookbooks | `drosera` |
 | Probes over those libraries | `trellis` |
 | The team workspace a person opens | `bloom` |
-| Family documentation, synced from every public repository | `docs` |
+| Shared documentation, synced from every public repository | `docs` |
 
 ## Skills
 
@@ -70,7 +70,7 @@ This file is the working method. A skill adds instructions and grants no consent
 
 ## Agents
 
-One working method lives here. Do not add a roster, and do not edit a sibling from this checkout.
+One working method lives here. Do not add a roster, and do not edit another system from this checkout.
 
 ## References
 

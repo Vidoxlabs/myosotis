@@ -73,10 +73,10 @@ No standalone events are introduced by `CAP-11`; context packet assembly emits `
 - Semantic embedding indexes or external database services inside `myosotis`.
 - Allowing any projection or trace output to expose forgotten memory text.
 
-## Family rules and conflicts
+## Shared rules and conflicts
 
 - Retrieval informs and memory keeps (`docs/interop.md`): `capillary` retrieves bounded context with provenance (`CAP-05`), while `myosotis` governs consent, structural forget, and continuity. Neither impersonates the other.
-- `myosotis` stays a zero-dependency pure reference library with no I/O, no model calls, and no sibling imports; `bloom` composes `myosotis` and `capillary`.
+- `myosotis` stays a zero-dependency pure reference library with no I/O, no model calls, and no cross-system imports; `bloom` composes `myosotis` and `capillary`.
 - Under `CAP-09` context compaction, any summary derived from recalled records links back to its replaced records so a structural forget invalidates derived summaries via epoch mismatch.
 - Aligns with `CAP-06` and `CAP-07`: experience receipts and memory records never satisfy an owner gate.
 
