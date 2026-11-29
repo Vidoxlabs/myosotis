@@ -9,7 +9,7 @@ Memory that keeps only what you allow
 
 Governed memory for agents: consent to keep, structural forget.
 
-Myosotis is the memory member of the bloom agent family. It holds the contracts and reference modules for agent memory where two promises sit on the face of the thing: memory is only kept under proper consent, and a real forget is structural. A forget invalidates every projection built before it and withholds forgotten content from later reads. A stale projection fails closed; it never resurrects.
+Myosotis is the memory system for the Vivarium agent platform. It holds the contracts and reference modules for agent memory where two promises sit on the face of the thing: memory is only kept under proper consent, and a real forget is structural. A forget invalidates every projection built before it and withholds forgotten content from later reads. A stale projection fails closed; it never resurrects.
 
 ## Status
 
@@ -48,9 +48,9 @@ Conflating them is the failure mode this fabric exists to prevent.
 
 A forget that only deletes a row leaves every cached copy of that row alive. Myosotis models forget as an epoch bump: every projection (a cache, an index, a summary) carries the epoch it was built at, and any projection whose stamp no longer matches fails closed. Reading it is refused until it is rebuilt from the store. Bypass and rebuild, never resurrect.
 
-## The family
+## The systems
 
-The family follows one design law: ordinary botanical words for public products, mirroring five flower-named personas.
+These systems follow one design law: ordinary botanical words for public products, named for what each system does.
 
 | Name | Province |
 | :--- | :--- |
@@ -61,7 +61,7 @@ The family follows one design law: ordinary botanical words for public products,
 | [`drosera`](https://github.com/Vidoxlabs/drosera) | Tool faces, skills, hooks, cookbooks |
 | [`trellis`](https://github.com/Vidoxlabs/trellis) | Multi-point testing with dated evidence |
 | [`bloom`](https://github.com/Vidoxlabs/bloom) | The team workspace harness |
-| [`docs`](https://github.com/Vidoxlabs/docs) | Family documentation, synced from every public repository |
+| [`docs`](https://github.com/Vidoxlabs/docs) | Shared documentation, synced from every public repository |
 
 ## Documentation
 
